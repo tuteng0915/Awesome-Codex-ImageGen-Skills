@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-17",
+  "status": "included; shared-input generations pending",
+  "entries": [
+    {
+      "slug": "ink-wash-poster",
+      "name": "Ink Wash Poster",
+      "repo": "TwentyfiveBTea/ink-wash-poster",
+      "section": "illustration",
+      "zh": "将照片或文字主题转译为现代水墨编辑海报，用纸张、墨色渗化、克制排印与留白组织画面。",
+      "en": "Turns photos or text themes into contemporary ink-wash editorial posters through paper, pigment diffusion, restrained typography and negative space.",
+      "input": [
+        "照片、主题、文章或精确文案",
+        "Photo, theme, article or exact copy"
+      ],
+      "output": [
+        "海报、实际 prompt、视觉配方与审阅说明",
+        "Poster, final prompt, visual recipe and review notes"
+      ],
+      "role": [
+        "默认调用内置生图，生成后检查构图、材质与文字",
+        "Uses native generation by default, then reviews composition, materials and text"
+      ],
+      "structure": "SKILL.md; references; examples; multilingual README",
+      "license": "AGPL-3.0",
+      "note": [
+        "水墨被当作材质而非固定古风滤镜。作者展示了山景照片转译；统一输入实测尚待补充。",
+        "Treats ink as a material rather than a fixed traditional filter. Upstream includes a mountain-photo transformation; shared-input tests are pending."
+      ]
+    },
+    {
+      "slug": "fantasy-qiqiguaiguai-skill",
+      "name": "FANTASY 奇奇怪怪",
+      "repo": "dacnay816y62-hub/fantasy-qiqiguaiguai-skill",
+      "section": "illustration",
+      "zh": "从照片、宠物、票据和生活碎片中提炼幽默角度，选择人像、杂物拼贴或全图压字方案，生成社交海报。",
+      "en": "Finds a humorous angle in photos, pets, receipts and everyday fragments, then creates social posters through portrait, object-collage or image-overlay layouts.",
+      "input": [
+        "照片、物件、截图与零散想法",
+        "Photos, objects, screenshots and loose ideas"
+      ],
+      "output": [
+        "主创意、标题、正文、视觉简报与海报",
+        "Core idea, headline, caption, visual brief and poster"
+      ],
+      "role": [
+        "将选定叙事与模板编译为当前环境生图工具可执行的提示词",
+        "Compiles the selected narrative and layout into prompts for the available image tool"
+      ],
+      "structure": "SKILL.md; agents/openai.yaml; references; examples",
+      "license": "MIT",
+      "note": [
+        "每轮围绕一个主梗组织素材；需检查小字与幽默是否成立。统一输入实测尚待补充。",
+        "Organizes each result around one core joke; small text and the joke need review. Shared-input tests are pending."
+      ]
+    },
+    {
+      "slug": "fantasy-life-force-portrait-photography",
+      "name": "Fantasy 生命感人像摄影",
+      "repo": "dacnay816y62-hub/fantasy-life-force-portrait-photography",
+      "section": "photo",
+      "zh": "在保留生活照人物与事件的前提下，重新组织光线、景深、色温和前景，也支持原创电影化人像。",
+      "en": "Reworks light, depth, color temperature and foreground while retaining a snapshot's people and event, with a separate original cinematic-portrait mode.",
+      "input": [
+        "生活照、人像参考或拍摄主题",
+        "Snapshot, portrait reference or photography theme"
+      ],
+      "output": [
+        "照片升级、氛围人像或原创样片",
+        "Photo enhancement, atmospheric portrait or original sample"
+      ],
+      "role": [
+        "由当前环境生成或编辑图像；身份与事件约束交给模型遵循",
+        "Uses the host image tool with explicit identity and event constraints"
+      ],
+      "structure": "SKILL.md; references; assets/atmosphere; assets/showcase",
+      "license": "未确认明确许可证 / No explicit license confirmed",
+      "note": [
+        "作者有天台、咖啡馆和书店前后对照。参考图片权利需分别确认；统一输入实测尚待补充。",
+        "Upstream has rooftop, cafe and bookstore comparisons. Reference-image rights require separate review; shared-input tests are pending."
+      ]
+    },
+    {
+      "slug": "window-scenery-skill",
+      "name": "Window Scenery / 车窗里的风景",
+      "repo": "dacnay816y62-hub/window-scenery-skill",
+      "section": "photo",
+      "zh": "以车窗、火车窗、船舱或机窗为前景，将真实地点重构成旅途中向外观看的摄影画面。",
+      "en": "Frames real destinations through car, train, boat or aircraft windows to create travel photographs from an in-transit viewpoint.",
+      "input": [
+        "地点、交通工具、天气、时间；可选参考图",
+        "Location, transport, weather, time and optional references"
+      ],
+      "output": [
+        "独立 3:4 旅行摄影图与可选地点标",
+        "Separate 3:4 travel photographs with optional location badges"
+      ],
+      "role": [
+        "生成无字底图；可选脚本后置地点标",
+        "Generates the image without text; an optional script adds the badge"
+      ],
+      "structure": "SKILL.md; references/style-guide.md; scripts/overlay_badge.py; examples",
+      "license": "未确认明确许可证 / No explicit license confirmed",
+      "note": [
+        "作者展示六类交通视角。统一输入需改编机位，不能当作忠实照片转绘；实测尚待补充。",
+        "Upstream shows six travel viewpoints. Shared-input use requires viewpoint adaptation, not faithful photo conversion; tests are pending."
+      ]
+    },
+    {
+      "slug": "travel-agents",
+      "name": "Travel Agents",
+      "repo": "wallyz-ai/travel-agents",
+      "section": "photo",
+      "zh": "让固定的小旅行者沿路线出发，以水彩明信片记录目的地、日期与当地活动，支持连续旅行状态。",
+      "en": "Sends a recurring tiny traveler along a route, recording destinations, dates and local activities as watercolor postcards with persistent journey state.",
+      "input": [
+        "目的地、旅行者形象或路线",
+        "Destination, traveler identity or route"
+      ],
+      "output": [
+        "16:9 水彩明信片、场景 prompt 与旅行状态",
+        "16:9 watercolor postcards, scene prompts and journey state"
+      ],
+      "role": [
+        "有原生工具时直接生图，也支持独立配置的 API；自动化需宿主能力",
+        "Uses native generation when available, with separately configured API options; scheduling needs host support"
+      ],
+      "structure": "travel-agents/SKILL.md; scripts; references; assets/style_samples; style-samples",
+      "license": "未确认明确许可证 / No explicit license confirmed",
+      "note": [
+        "连续角色与环境主导构图是重点。收录不启动定时任务；统一输入实测尚待补充。",
+        "Focuses on recurring identity and environment-first scenes. Listing it does not start automation; shared-input tests are pending."
+      ]
+    },
+    {
+      "slug": "photo-to-minimal-form-poster",
+      "name": "Photo to Minimal Form Poster",
+      "repo": "SARSfang/photo-to-minimal-form-poster",
+      "section": "photo",
+      "zh": "将照片制作成上半摄影、下半简化抽象的 3:4 双联海报，通过系列锁与逐图 manifest 维持一致性。",
+      "en": "Creates 3:4 posters with photography above simplified abstraction, using series locks and per-photo manifests for consistency.",
+      "input": [
+        "一张或多张照片；可选系列锁",
+        "One or more photos and optional series lock"
+      ],
+      "output": [
+        "每张照片一幅编辑海报与 manifest",
+        "One editorial poster and manifest per photo"
+      ],
+      "role": [
+        "直接参考源照片生成抽象区；要求上半只裁剪，需检查是否被重绘",
+        "Uses the source image directly; requires a crop-only photographic half that must be checked for redraw"
+      ],
+      "structure": "SKILL.md; references; series-lock templates; poster-manifest templates; standalone distribution",
+      "license": "MIT",
+      "note": [
+        "与 Photo Abstract Editorial 方向相近，区别在严格 50:50、轮廓抽象与可传递系列状态。统一输入实测尚待补充。",
+        "Related to Photo Abstract Editorial, with strict 50:50 layout, contour abstraction and portable series state. Shared-input tests are pending."
+      ]
+    },
+    {
+      "slug": "codex-ppt-skill",
+      "name": "Codex PPT Skill",
+      "repo": "ningzimu/codex-ppt-skill",
+      "section": "presentation",
+      "zh": "从文章、报告、论文或课程内容规划大纲与视觉方向，逐页生成整幅幻灯片图片，再组装为 PPTX。",
+      "en": "Plans an outline and visual direction from articles, reports, papers or lessons, generates full-slide images and assembles a PPTX.",
+      "input": [
+        "文章、报告、论文、课程笔记或大纲",
+        "Article, report, paper, lesson notes or outline"
+      ],
+      "output": [
+        "16:9 图片式幻灯片与 PPTX",
+        "16:9 image-based slides and PPTX"
+      ],
+      "role": [
+        "优先内置生图；脚本负责组装，整页元素默认不可独立编辑",
+        "Prefers native image generation; scripts assemble slides whose elements are not separately editable"
+      ],
+      "structure": "skills/codex-ppt/SKILL.md; docs; prompts; references; scripts/assemble_ppt.py",
+      "license": "MIT",
+      "note": [
+        "先确认大纲与样张，再批量制作。作者有案例展示；单页改编不能代表完整 deck 流程，统一输入实测尚待补充。",
+        "Approves outline and sample before batch production. Upstream publishes examples; a single adapted slide does not validate the full deck workflow. Shared-input tests are pending."
+      ]
+    }
+  ]
+}

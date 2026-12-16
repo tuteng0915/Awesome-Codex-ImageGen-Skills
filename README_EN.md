@@ -6,7 +6,7 @@
   <p>
     <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/Codex-ImageGen-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex ImageGen">
-    <img src="https://img.shields.io/badge/skills-68-ec4899?style=flat-square" alt="68 curated skill entries">
+    <img src="https://img.shields.io/badge/skills-75-ec4899?style=flat-square" alt="75 curated skill entries">
     <img src="https://img.shields.io/badge/generated_samples-296-7c3aed?style=flat-square" alt="296 generated samples">
     <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square" alt="PRs welcome"></a>
   </p>
@@ -24,6 +24,8 @@ This collection highlights projects that package visual methods, domain knowledg
 
 > 🖼️ Every four-up preview follows the same order: Built / Architecture · Nature / Landscape · People / Props · Animals / Interaction. Click any preview to open the four full-resolution originals.
 
+🌐 [Gallery preview and deployment guide](gallery/README.md) · 🤖 [Machine-readable catalog](catalog/gallery.json)
+
 ## 🧭 Contents
 
 - 📸 [Photo & Editorial](#photo--editorial)
@@ -39,6 +41,86 @@ This collection highlights projects that package visual methods, domain knowledg
 
 <a id="photo--editorial"></a>
 ## Photo & Editorial
+
+### [Fantasy 生命感人像摄影](https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography)
+
+Reworks light, depth, color temperature and foreground while retaining a snapshot's people and event, with a separate original cinematic-portrait mode.
+
+- **Author:** [dacnay816y62-hub](https://github.com/dacnay816y62-hub)
+- **Input:** Snapshot, portrait reference or photography theme
+- **Output:** Photo enhancement, atmospheric portrait or original sample
+- **ImageGen role:** Uses the host image tool with explicit identity and event constraints
+- **Structure:** SKILL.md; references; assets/atmosphere; assets/showcase
+- **License:** 未确认明确许可证 / No explicit license confirmed
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Upstream has rooftop, cafe and bookstore comparisons. Reference-image rights require separate review; shared-input tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography#readme)
+
+### [Window Scenery / 车窗里的风景](https://github.com/dacnay816y62-hub/window-scenery-skill)
+
+Frames real destinations through car, train, boat or aircraft windows to create travel photographs from an in-transit viewpoint.
+
+- **Author:** [dacnay816y62-hub](https://github.com/dacnay816y62-hub)
+- **Input:** Location, transport, weather, time and optional references
+- **Output:** Separate 3:4 travel photographs with optional location badges
+- **ImageGen role:** Generates the image without text; an optional script adds the badge
+- **Structure:** SKILL.md; references/style-guide.md; scripts/overlay_badge.py; examples
+- **License:** 未确认明确许可证 / No explicit license confirmed
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Upstream shows six travel viewpoints. Shared-input use requires viewpoint adaptation, not faithful photo conversion; tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/dacnay816y62-hub/window-scenery-skill#readme)
+
+### [Travel Agents](https://github.com/wallyz-ai/travel-agents)
+
+Sends a recurring tiny traveler along a route, recording destinations, dates and local activities as watercolor postcards with persistent journey state.
+
+- **Author:** [wallyz-ai](https://github.com/wallyz-ai)
+- **Input:** Destination, traveler identity or route
+- **Output:** 16:9 watercolor postcards, scene prompts and journey state
+- **ImageGen role:** Uses native generation when available, with separately configured API options; scheduling needs host support
+- **Structure:** travel-agents/SKILL.md; scripts; references; assets/style_samples; style-samples
+- **License:** 未确认明确许可证 / No explicit license confirmed
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Focuses on recurring identity and environment-first scenes. Listing it does not start automation; shared-input tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/wallyz-ai/travel-agents#readme)
+
+### [Photo to Minimal Form Poster](https://github.com/SARSfang/photo-to-minimal-form-poster)
+
+Creates 3:4 posters with photography above simplified abstraction, using series locks and per-photo manifests for consistency.
+
+- **Author:** [SARSfang](https://github.com/SARSfang)
+- **Input:** One or more photos and optional series lock
+- **Output:** One editorial poster and manifest per photo
+- **ImageGen role:** Uses the source image directly; requires a crop-only photographic half that must be checked for redraw
+- **Structure:** SKILL.md; references; series-lock templates; poster-manifest templates; standalone distribution
+- **License:** MIT
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Related to Photo Abstract Editorial, with strict 50:50 layout, contour abstraction and portable series state. Shared-input tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/SARSfang/photo-to-minimal-form-poster#readme)
 
 ### [Photo Abstract Editorial](https://github.com/ZzzLc0405/photo-abstract-editorial)
 
@@ -1006,6 +1088,46 @@ It does not duplicate Yarn Rug Reference despite the shared fiber medium. Yarn R
 <a id="illustrations--posters"></a>
 ## Illustrations & Posters
 
+### [Ink Wash Poster](https://github.com/TwentyfiveBTea/ink-wash-poster)
+
+Turns photos or text themes into contemporary ink-wash editorial posters through paper, pigment diffusion, restrained typography and negative space.
+
+- **Author:** [TwentyfiveBTea](https://github.com/TwentyfiveBTea)
+- **Input:** Photo, theme, article or exact copy
+- **Output:** Poster, final prompt, visual recipe and review notes
+- **ImageGen role:** Uses native generation by default, then reviews composition, materials and text
+- **Structure:** SKILL.md; references; examples; multilingual README
+- **License:** AGPL-3.0
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Treats ink as a material rather than a fixed traditional filter. Upstream includes a mountain-photo transformation; shared-input tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/TwentyfiveBTea/ink-wash-poster#readme)
+
+### [FANTASY 奇奇怪怪](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill)
+
+Finds a humorous angle in photos, pets, receipts and everyday fragments, then creates social posters through portrait, object-collage or image-overlay layouts.
+
+- **Author:** [dacnay816y62-hub](https://github.com/dacnay816y62-hub)
+- **Input:** Photos, objects, screenshots and loose ideas
+- **Output:** Core idea, headline, caption, visual brief and poster
+- **ImageGen role:** Compiles the selected narrative and layout into prompts for the available image tool
+- **Structure:** SKILL.md; agents/openai.yaml; references; examples
+- **License:** MIT
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Organizes each result around one core joke; small text and the joke need review. Shared-input tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill#readme)
+
 ### [DnR FlatPic](https://github.com/CreateLafont/dnr-flat-pic)
 
 Compresses a photo into a few identity-bearing shapes, then rebuilds it as a saturated flat illustration with crisp boundaries and large solid fills rather than tracing it or applying a cartoon filter.
@@ -1345,6 +1467,26 @@ Our four samples use the image-derived palette, 4:3 for landscape inputs, and 3:
 
 <a id="presentations--diagrams"></a>
 ## Presentations & Diagrams
+
+### [Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)
+
+Plans an outline and visual direction from articles, reports, papers or lessons, generates full-slide images and assembles a PPTX.
+
+- **Author:** [ningzimu](https://github.com/ningzimu)
+- **Input:** Article, report, paper, lesson notes or outline
+- **Output:** 16:9 image-based slides and PPTX
+- **ImageGen role:** Prefers native image generation; scripts assemble slides whose elements are not separately editable
+- **Structure:** skills/codex-ppt/SKILL.md; docs; prompts; references; scripts/assemble_ppt.py
+- **License:** MIT
+
+<details>
+<summary><strong>✨ Features & notes</strong></summary>
+
+Approves outline and sample before batch production. Upstream publishes examples; a single adapted slide does not validate the full deck workflow. Shared-input tests are pending.
+
+</details>
+
+[Author examples & documentation ↗](https://github.com/ningzimu/codex-ppt-skill#readme)
 
 ### [Ian Handdrawn PPT](https://github.com/helloianneo/ian-handdrawn-ppt)
 

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover Codex ImageGen skills through real examples, categories, and source attribution.">
+<title>Codex ImageGen — Visual Skill Library</title>
+<link rel="stylesheet" href="style.css">
+<header><a class="brand" href="#">✳ IMAGEGEN / SKILLS</a><nav><a href="catalog/gallery.json">JSON ↗</a><a href="https://github.com/tuteng0915/Awesome-Codex-ImageGen-Skills">GitHub ↗</a><button id="language">English</button></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">A CURATED LIBRARY OF VISUAL POSSIBILITIES</div><h1 id="title">让好方法，<br>被看见。</h1><div class="hero-bottom"><p id="intro">从照片到海报，从灵感到工作流。<br>用真实生成结果，发现你的下一个画图 Skill。</p><p id="stats" class="stats" aria-live="polite"></p></div></section>
+<section class="browse" aria-label="Browse skills"><div class="toolbar"><label><span id="search-label">搜索作品、作者或方法</span><input id="search" type="search" placeholder="搜索 Skill…"></label><button id="clear" type="button">清除</button><span id="count" aria-live="polite"></span></div><div id="suggestions" class="suggestions"></div><div id="filters" class="filters" aria-label="Categories"></div><div class="viewbar"><div id="scenes" class="scenes" aria-label="Sample input"></div><label><span id="sort-label">排序</span> <select id="sort"><option value="default">目录顺序</option><option value="name">名称 A–Z</option></select></label></div><div id="grid" class="grid"></div><p id="empty" hidden></p><nav id="pagination" class="pagination" aria-label="Pagination"></nav></section>
+<section class="machine"><h2 id="machine-title">也为你的 Agent 准备好了。</h2><p id="machine-copy">读取结构化目录，按输入、输出、分类与许可发现合适的 Skill。运行前请阅读上游说明。</p><a href="catalog/gallery.json">catalog/gallery.json ↗</a></section>
+</main><footer><span>Awesome Codex ImageGen Skills</span><span id="credit">作品与方法归原作者所有 · 请遵守各自许可</span></footer>
+<dialog id="detail"><div class="dialog-nav"><button id="previous-skill">←</button><span id="detail-position"></span><button id="next-skill">→</button><button id="close" aria-label="Close">×</button></div><div id="detail-content"></div></dialog>
+<script src="app.js" defer></script>
+</html>

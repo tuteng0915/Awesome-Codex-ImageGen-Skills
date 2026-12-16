@@ -1,4 +1,5 @@
 .DS_Store
+/_site/
 
 # Read-only clones of upstream skills used for local review and benchmarks.
 /upstream/

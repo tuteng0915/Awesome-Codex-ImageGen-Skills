@@ -6,7 +6,7 @@
   <p>
     <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/Codex-ImageGen-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex ImageGen">
-    <img src="https://img.shields.io/badge/skills-68-ec4899?style=flat-square" alt="68 curated skill entries">
+    <img src="https://img.shields.io/badge/skills-75-ec4899?style=flat-square" alt="75 curated skill entries">
     <img src="https://img.shields.io/badge/generated_samples-296-7c3aed?style=flat-square" alt="296 generated samples">
     <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square" alt="PRs welcome"></a>
   </p>
@@ -21,6 +21,8 @@
 ---
 
 这里收集那些把视觉方法、领域知识和创作流程封装进 `SKILL.md`，并使用 Codex harness 内置 `image_gen` 生成或编辑图片的优秀项目。
+
+🌐 [Gallery 本地预览与部署说明](gallery/README.md) · 🤖 [机器可读目录](catalog/gallery.json)
 
 > 🖼️ 四联预览均按「人造 / 建筑 · 自然 / 景观 · 人物 / 道具 · 动物 / 互动」排列；点击任意预览可查看四张高清原图。
 
@@ -40,6 +42,86 @@
 
 <a id="photo--editorial"></a>
 ## 照片与编辑设计
+
+### [Fantasy 生命感人像摄影](https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography)
+
+在保留生活照人物与事件的前提下，重新组织光线、景深、色温和前景，也支持原创电影化人像。
+
+- **Author:** [dacnay816y62-hub](https://github.com/dacnay816y62-hub)
+- **Input:** 生活照、人像参考或拍摄主题
+- **Output:** 照片升级、氛围人像或原创样片
+- **ImageGen role:** 由当前环境生成或编辑图像；身份与事件约束交给模型遵循
+- **Structure:** SKILL.md; references; assets/atmosphere; assets/showcase
+- **License:** 未确认明确许可证 / No explicit license confirmed
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+作者有天台、咖啡馆和书店前后对照。参考图片权利需分别确认；统一输入实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography#readme)
+
+### [Window Scenery / 车窗里的风景](https://github.com/dacnay816y62-hub/window-scenery-skill)
+
+以车窗、火车窗、船舱或机窗为前景，将真实地点重构成旅途中向外观看的摄影画面。
+
+- **Author:** [dacnay816y62-hub](https://github.com/dacnay816y62-hub)
+- **Input:** 地点、交通工具、天气、时间；可选参考图
+- **Output:** 独立 3:4 旅行摄影图与可选地点标
+- **ImageGen role:** 生成无字底图；可选脚本后置地点标
+- **Structure:** SKILL.md; references/style-guide.md; scripts/overlay_badge.py; examples
+- **License:** 未确认明确许可证 / No explicit license confirmed
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+作者展示六类交通视角。统一输入需改编机位，不能当作忠实照片转绘；实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/dacnay816y62-hub/window-scenery-skill#readme)
+
+### [Travel Agents](https://github.com/wallyz-ai/travel-agents)
+
+让固定的小旅行者沿路线出发，以水彩明信片记录目的地、日期与当地活动，支持连续旅行状态。
+
+- **Author:** [wallyz-ai](https://github.com/wallyz-ai)
+- **Input:** 目的地、旅行者形象或路线
+- **Output:** 16:9 水彩明信片、场景 prompt 与旅行状态
+- **ImageGen role:** 有原生工具时直接生图，也支持独立配置的 API；自动化需宿主能力
+- **Structure:** travel-agents/SKILL.md; scripts; references; assets/style_samples; style-samples
+- **License:** 未确认明确许可证 / No explicit license confirmed
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+连续角色与环境主导构图是重点。收录不启动定时任务；统一输入实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/wallyz-ai/travel-agents#readme)
+
+### [Photo to Minimal Form Poster](https://github.com/SARSfang/photo-to-minimal-form-poster)
+
+将照片制作成上半摄影、下半简化抽象的 3:4 双联海报，通过系列锁与逐图 manifest 维持一致性。
+
+- **Author:** [SARSfang](https://github.com/SARSfang)
+- **Input:** 一张或多张照片；可选系列锁
+- **Output:** 每张照片一幅编辑海报与 manifest
+- **ImageGen role:** 直接参考源照片生成抽象区；要求上半只裁剪，需检查是否被重绘
+- **Structure:** SKILL.md; references; series-lock templates; poster-manifest templates; standalone distribution
+- **License:** MIT
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+与 Photo Abstract Editorial 方向相近，区别在严格 50:50、轮廓抽象与可传递系列状态。统一输入实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/SARSfang/photo-to-minimal-form-poster#readme)
 
 ### [Photo Abstract Editorial](https://github.com/ZzzLc0405/photo-abstract-editorial)
 
@@ -1007,6 +1089,46 @@ showcase 中的动物、幽灵、机器人和物件整体具有清楚的圆形�
 <a id="illustrations--posters"></a>
 ## 插画与海报
 
+### [Ink Wash Poster](https://github.com/TwentyfiveBTea/ink-wash-poster)
+
+将照片或文字主题转译为现代水墨编辑海报，用纸张、墨色渗化、克制排印与留白组织画面。
+
+- **Author:** [TwentyfiveBTea](https://github.com/TwentyfiveBTea)
+- **Input:** 照片、主题、文章或精确文案
+- **Output:** 海报、实际 prompt、视觉配方与审阅说明
+- **ImageGen role:** 默认调用内置生图，生成后检查构图、材质与文字
+- **Structure:** SKILL.md; references; examples; multilingual README
+- **License:** AGPL-3.0
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+水墨被当作材质而非固定古风滤镜。作者展示了山景照片转译；统一输入实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/TwentyfiveBTea/ink-wash-poster#readme)
+
+### [FANTASY 奇奇怪怪](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill)
+
+从照片、宠物、票据和生活碎片中提炼幽默角度，选择人像、杂物拼贴或全图压字方案，生成社交海报。
+
+- **Author:** [dacnay816y62-hub](https://github.com/dacnay816y62-hub)
+- **Input:** 照片、物件、截图与零散想法
+- **Output:** 主创意、标题、正文、视觉简报与海报
+- **ImageGen role:** 将选定叙事与模板编译为当前环境生图工具可执行的提示词
+- **Structure:** SKILL.md; agents/openai.yaml; references; examples
+- **License:** MIT
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+每轮围绕一个主梗组织素材；需检查小字与幽默是否成立。统一输入实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill#readme)
+
 ### [DnR FlatPic](https://github.com/CreateLafont/dnr-flat-pic)
 
 将照片语义压缩为少量关键形状，再用高饱和、硬边界、固定色卡的大块纯色重建扁平插画，而不是描边或叠加卡通滤镜。
@@ -1346,6 +1468,26 @@ showcase 中的动物、幽灵、机器人和物件整体具有清楚的圆形�
 
 <a id="presentations--diagrams"></a>
 ## 演示与图示
+
+### [Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)
+
+从文章、报告、论文或课程内容规划大纲与视觉方向，逐页生成整幅幻灯片图片，再组装为 PPTX。
+
+- **Author:** [ningzimu](https://github.com/ningzimu)
+- **Input:** 文章、报告、论文、课程笔记或大纲
+- **Output:** 16:9 图片式幻灯片与 PPTX
+- **ImageGen role:** 优先内置生图；脚本负责组装，整页元素默认不可独立编辑
+- **Structure:** skills/codex-ppt/SKILL.md; docs; prompts; references; scripts/assemble_ppt.py
+- **License:** MIT
+
+<details>
+<summary><strong>✨ 特色与备注</strong></summary>
+
+先确认大纲与样张，再批量制作。作者有案例展示；单页改编不能代表完整 deck 流程，统一输入实测尚待补充。
+
+</details>
+
+[作者示例与使用说明 ↗](https://github.com/ningzimu/codex-ppt-skill#readme)
 
 ### [Ian Handdrawn PPT](https://github.com/helloianneo/ian-handdrawn-ppt)
 
