@@ -1,6 +1,6 @@
 # 待讨论候选 · 2026-12-16
 
-发现时已与 README 的 68 个条目核对。2026-12-17 用户批准全部收录，现已加入中英文 README。以下保留发现时的筛选意见；新条目的统一输入实测仍待补充，不把作者展示当作本仓库实测。
+发现时已与 README 的 68 个条目核对。2026-12-17 用户批准全部收录，现已加入中英文 README。以下保留发现时的筛选意见；七个新条目已补齐四张统一输入，共 28 张本仓库生成输出；改编范围与限制见各条目的 run.json，不把作者展示当作本仓库实测。
 
 发现来源：[Codex Visual Skill Radar](https://jeffreylexxx.github.io/codex-visual-skill-radar/)、[FANTASY 作者仓库列表](https://github.com/dacnay816y62-hub?tab=repositories)及 GitHub 检索。第三方目录只作线索，描述以原仓库 README / SKILL.md 为依据，不采用目录的评分作为质量结论。
 

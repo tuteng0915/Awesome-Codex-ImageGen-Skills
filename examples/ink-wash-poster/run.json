@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/TwentyfiveBTea/ink-wash-poster",
+  "upstream_commit": "f3dc0929ef92715a7a3a157285f3287f39695234",
+  "scope_and_limitations": {
+    "zh": "四张统一输入已实测：水墨渗化、纸纹与留白形成统一系列，场景中的主色和关键对象仍可辨认。双人图的持机手势有偏差，不能作为精确动作保真的证明。",
+    "en": "All four shared inputs were tested. Ink blooms, paper texture and negative space form a coherent series with recognizable source colors and objects. The camera-holding gesture drifts in the two-person result; this is not evidence of exact pose fidelity."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "41f0e1a53845819133dc144972cb2b80f20662fbb4971c7c527a749ab0557021",
+      "width": 1122,
+      "height": 1402,
+      "prompt": "Create one 4:5 contemporary ink-wash editorial poster, using the attached photo as subject reference, not a pasted photo panel. Preserve cafe identity: teal awning, orange door, red bicycle left, exactly three terracotta planters right, black streetlamp. Reinterpret in wet ink blooms, dry-brush breaks, muted teal/orange/red pigment on cool porcelain white fibrous paper, compact integrated subject around lower middle occupying 50%, generous quiet paper, edges dissolve into paper, understated modern editorial composition, no traditional calligraphy. Completely textless; no typography or legible symbols of any kind. Render only allowed in-image text: []. No other words, numerals, dates, signs, seals. Keep counts and relationships recognizable. Single finished artwork not mockup.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "a1510b7d6b94145b8dd99322f36f0d92466fd5e4f0a8f0c4bdf2dc88608488f0",
+      "width": 1122,
+      "height": 1402,
+      "prompt": "Create one 4:5 contemporary ink-wash editorial poster. Attached image is subject reference, not a pasted photo panel. Wet ink blooms, dry brush edges, subdued source-derived pigments on fibrous pale paper; integrated recognizable subject around lower middle, 50% art and generous quiet paper. Not traditional calligraphy. Text gate allowed list: []. Absolutely no added text, numerals, seals or signage. Keep counts and spatial relationships. Single finished artwork. Subject: turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "b52ba79352edfacc5ddce041a2db5a3c546bcbf752395f21cf702c4ee1c58bff",
+      "width": 1122,
+      "height": 1402,
+      "prompt": "Create one 4:5 contemporary ink-wash editorial poster. Attached image is subject reference, not a pasted photo panel. Wet ink blooms, dry brush edges, subdued source-derived pigments on fibrous pale paper; integrated recognizable subject around lower middle, 50% art and generous quiet paper. Not traditional calligraphy. Text gate allowed list: []. Absolutely no added text, numerals, seals or signage. Keep counts and spatial relationships. Single finished artwork. Subject: exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "969021f4c9c834fda6e0dbc3789ff3a201d2c335c478e954d46b7085949a79ea",
+      "width": 1122,
+      "height": 1402,
+      "prompt": "Create one 4:5 contemporary ink-wash editorial poster. Attached image is subject reference, not a pasted photo panel. Wet ink blooms, dry brush edges, subdued source-derived pigments on fibrous pale paper; integrated recognizable subject around lower middle, 50% art and generous quiet paper. Not traditional calligraphy. Text gate allowed list: []. Absolutely no added text, numerals, seals or signage. Keep counts and spatial relationships. Single finished artwork. Subject: exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/wallyz-ai/travel-agents",
+  "upstream_commit": "cfc9ab313da4f66c954963118fd71569dd06603d",
+  "scope_and_limitations": {
+    "zh": "四张按直接明信片路径生成，以同一小机器人旅行者串联场景，环境占主导。地点标签是合成场景名称，2026.08.21 是示例日期；本轮未验证持久旅行状态、路线规划或定时任务。",
+    "en": "Four direct-path postcards connect the scenes through the same tiny robot traveler and environment-first watercolor composition. Labels name synthetic scenes; 2026.08.21 is an illustrative date. Persistent journey state, routing and scheduled execution were not tested."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "385213aba8ba065c9be33bd425aa587fe61289666b45cb63c105deda80e72f17",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Travel Agents direct postcard fast path. Make one 16:9 horizontal watercolor travel postcard on textured warm white paper using the attached fixture as destination reference. Environment-first expansive composition, breathable light washes, fine spontaneous pen details. Preserve white corner cafe with teal awning, orange door, red bicycle at left, exactly three terracotta planters at right and black streetlamp. Add the SAME recurring tiny traveler: cream-colored little robot with red scarf and ochre backpack, very small off-center, quietly pausing beside the cafe bicycle. The traveler is a small accent, never center-stage. Upper left only a discreet handwritten signature-sized label “Cafe Corner” with “2026.08.21” beneath. These are imagined fixture destinations, no invented real addresses. No other text or postcard border. Watercolor illustration, not photo collage.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "15bdb0576bbd5b0c6365368b7148dac264f1bf2c5e7392f6e29463a5acba13e5",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Travel Agents direct postcard fast path. Make one 16:9 horizontal watercolor travel postcard on textured warm white paper using the attached fixture as destination reference. Environment-first expansive composition, breathable light washes, fine spontaneous pen details. Preserve turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people. Add the SAME recurring tiny traveler: cream-colored little robot with red scarf and ochre backpack, very small off-center, quietly watching water from bridge, distinct from red umbrella. The traveler is a small accent, never center-stage. Upper left only a discreet handwritten signature-sized label “Mountain Lake” with “2026.08.21” beneath. These are imagined fixture destinations, no invented real addresses. No other text or postcard border. Watercolor illustration, not photo collage.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "49e952fe1a7464555a3970acfe88f7f050307b57dc90c220764c06d18e008840",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Travel Agents direct postcard fast path. Make one 16:9 horizontal watercolor travel postcard on textured warm white paper using the attached fixture as destination reference. Environment-first expansive composition, breathable light washes, fine spontaneous pen details. Preserve exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction. Add the SAME recurring tiny traveler: cream-colored little robot with red scarf and ochre backpack, very small off-center, quietly watching the two photographers from the far edge of table. The traveler is a small accent, never center-stage. Upper left only a discreet handwritten signature-sized label “Photo Studio” with “2026.08.21” beneath. These are imagined fixture destinations, no invented real addresses. No other text or postcard border. Watercolor illustration, not photo collage.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "212588b366c7be0c18c92dbc3b255e9baf949d5523b24d8895c34c62860b425e",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Travel Agents direct postcard fast path. Make one 16:9 horizontal watercolor travel postcard on textured warm white paper using the attached fixture as destination reference. Environment-first expansive composition, breathable light washes, fine spontaneous pen details. Preserve exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action. Add the SAME recurring tiny traveler: cream-colored little robot with red scarf and ochre backpack, very small off-center, quietly watching the pets from the far end of rug. The traveler is a small accent, never center-stage. Upper left only a discreet handwritten signature-sized label “Home” with “2026.08.21” beneath. These are imagined fixture destinations, no invented real addresses. No other text or postcard border. Watercolor illustration, not photo collage.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}

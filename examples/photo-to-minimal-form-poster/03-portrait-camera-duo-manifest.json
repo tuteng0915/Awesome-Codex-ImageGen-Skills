@@ -1,0 +1,100 @@
+{
+  "document_type": "poster-manifest",
+  "schema_version": 3,
+  "source": {
+    "label": "03-portrait-camera-duo",
+    "orientation": "portrait"
+  },
+  "series": {
+    "preset_id": "ivory-editorial-v1",
+    "lock_schema_version": 3
+  },
+  "crop": {
+    "target_ratio": "3:2",
+    "description": "Subject-focused source crop requested in upper half; generated image fidelity not guaranteed.",
+    "protected_content": [
+      "Navy woman silhouette",
+      "Ochre man silhouette",
+      "Teal camera",
+      "Table line and contact-sheet grid",
+      "Blue mug circle"
+    ],
+    "discarded_secondary_content": [
+      "Peripheral background reduced"
+    ]
+  },
+  "resolved_palette": {
+    "restraint_note": "Approximate source-derived color roles, not measured sampled pixels",
+    "colors": [
+      {
+        "role": "subject",
+        "value": "#20354D",
+        "is_mandatory": true
+      },
+      {
+        "role": "dark-anchor",
+        "value": "#352D24",
+        "is_mandatory": true
+      },
+      {
+        "role": "accent",
+        "value": "#C58B2E",
+        "is_mandatory": true
+      }
+    ]
+  },
+  "resolved_elements": {
+    "count": 5,
+    "elements": [
+      {
+        "role": "primary-form",
+        "description": "Navy woman silhouette",
+        "photo_origin": "03-portrait-camera-duo",
+        "is_mandatory": true
+      },
+      {
+        "role": "secondary-structure",
+        "description": "Ochre man silhouette",
+        "photo_origin": "03-portrait-camera-duo",
+        "is_mandatory": true
+      },
+      {
+        "role": "spatial-anchor",
+        "description": "Teal camera",
+        "photo_origin": "03-portrait-camera-duo",
+        "is_mandatory": true
+      },
+      {
+        "role": "detail-mark",
+        "description": "Table line and contact-sheet grid",
+        "photo_origin": "03-portrait-camera-duo",
+        "is_mandatory": false
+      },
+      {
+        "role": "organic-accent",
+        "description": "Blue mug circle",
+        "photo_origin": "03-portrait-camera-duo",
+        "is_mandatory": false
+      }
+    ]
+  },
+  "generation": {
+    "status": "generated",
+    "retry_count": 0,
+    "retry_defect": null
+  },
+  "quality_checks": {
+    "canvas_3_4": true,
+    "one_source": true,
+    "split_exactly_50_50": null,
+    "photo_fills_top_edge_to_edge": true,
+    "no_divider_no_gap": true,
+    "photo_strictly_faithful": null,
+    "element_count_in_range": true,
+    "no_added_text": true,
+    "instantly_recognizable": true
+  },
+  "notes": [
+    "Visual review only; exact split and pixel-level photographic fidelity were not verified. See run.json for actual prompt, dimensions, hashes and upstream revision."
+  ]
+}

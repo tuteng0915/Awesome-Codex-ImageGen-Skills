@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/SARSfang/photo-to-minimal-form-poster",
+  "upstream_commit": "0a294eaef8e7053666a000a05676b1e8cdff7449",
+  "scope_and_limitations": {
+    "zh": "四张均测试上半摄影、下半轮廓抽象的双联结构，并记录系列锁与逐图 manifest。严格 50:50、3:4 和上半只裁剪是作者规范，生成结果仍需逐项检查；内置模型可能重绘照片，不能宣称像素级原图保真。",
+    "en": "All four test photography-above / contour-abstraction-below layouts, with a series lock and per-source manifests. Exact 50:50, 3:4 and crop-only photography are upstream requirements that still need individual checks. Native generation can redraw the photo, so pixel-level source fidelity is not claimed."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "f59c02d5e077dc73c2ebdda6521405231ad5bf34a608c3a7f3db0174de8fd1c4",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one strictly 3:4 vertical minimal editorial diptych poster, ivory-editorial-v1. Source photograph attached is a strict photographic asset: top exactly 50% must be the actual source photograph, only subject-focused 3:2 crop allowed, no repainting, retouching or grading. Bottom exactly 50% flat ivory #F3EBDD, with a centered minimal geometric abstraction of its distinctive contours in 4–7 elements, wide negative-space margins, no border/gap/divider and absolutely no added text. Preserve top source white corner cafe with teal awning, orange door, red bicycle at left, exactly three terracotta planters at right and black streetlamp. Bottom abstract source only: teal awning trapezoid, orange door rectangle, black streetlamp line, red bicycle two circles and frame, three small terracotta pot blocks. Subject color, dark anchor and accent must all be source-derived. Clean flat shapes and fine lines, recognizable reduction, not random decorative shapes.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "ae9000572ac4a5e59de2da78fca5ddbc96fe8baad8393dbdb6f8abd0ad40029f",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one strictly 3:4 vertical minimal editorial diptych poster, ivory-editorial-v1. Source photograph attached is a strict photographic asset: top exactly 50% must be the actual source photograph, only subject-focused 3:2 crop allowed, no repainting, retouching or grading. Bottom exactly 50% flat ivory #F3EBDD, with a centered minimal geometric abstraction of its distinctive contours in 4–7 elements, wide negative-space margins, no border/gap/divider and absolutely no added text. Preserve top source turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people. Bottom abstract source only: two angular mountain forms, turquoise lake color field, dark green forest strip, bridge fine lines and tiny red umbrella arc. Subject color, dark anchor and accent must all be source-derived. Clean flat shapes and fine lines, recognizable reduction, not random decorative shapes.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "6136e9e1b607707014a083fcf5f5aca2e37f5baf98aa7016d8e9b2969acddace",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one strictly 3:4 vertical minimal editorial diptych poster, ivory-editorial-v1. Source photograph attached is a strict photographic asset: top exactly 50% must be the actual source photograph, only subject-focused 3:2 crop allowed, no repainting, retouching or grading. Bottom exactly 50% flat ivory #F3EBDD, with a centered minimal geometric abstraction of its distinctive contours in 4–7 elements, wide negative-space margins, no border/gap/divider and absolutely no added text. Preserve top source exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction. Bottom abstract source only: two recognizable seated figure silhouettes navy and ochre, teal camera rectangle, wooden tabletop line, blue mug disk. Subject color, dark anchor and accent must all be source-derived. Clean flat shapes and fine lines, recognizable reduction, not random decorative shapes.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "93bcbfcfdf848e2baebe1b3dc828e137376c7a673b1b50092b259df4dfa15e37",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one strictly 3:4 vertical minimal editorial diptych poster, ivory-editorial-v1. Source photograph attached is a strict photographic asset: top exactly 50% must be the actual source photograph, only subject-focused 3:2 crop allowed, no repainting, retouching or grading. Bottom exactly 50% flat ivory #F3EBDD, with a centered minimal geometric abstraction of its distinctive contours in 4–7 elements, wide negative-space margins, no border/gap/divider and absolutely no added text. Preserve top source exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action. Bottom abstract source only: orange curved cat silhouette, black-white dog silhouette, red yarn circle with fine pulling line, green couch rectangle. Subject color, dark anchor and accent must all be source-derived. Clean flat shapes and fine lines, recognizable reduction, not random decorative shapes.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}

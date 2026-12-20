@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/dacnay816y62-hub/window-scenery-skill",
+  "upstream_commit": "0f1ce04f66680ad9f99440b5731ea35236355ec7",
+  "scope_and_limitations": {
+    "zh": "四张均为视角改编：从交通工具窗内看向咖啡馆、山湖、摄影工作室和开放式客厅，保留窗框与玻璃反射。人物和动物场景经过空间重构，不能当作原场景的忠实记录；未添加虚构地名标。",
+    "en": "All four are viewpoint adaptations: vehicle windows frame the cafe, lake, photography studio and open living room, with visible frames and glass reflections. People and animal scenes are spatially reconstructed rather than faithful records of the original location. No invented location badges were added."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "cb8acbc76c31f6e3adf0f517fa64bf6f9c18d1fe01ae2bcf9e90efc511752ad7",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one 3:4 travel photograph using attached image as content reference and adapting its viewpoint. View from parked bus side window at this cafe street; dark slim frame on left and top, subtle reflection, cafe fully readable outside. Preserve recognizable source details: white corner cafe with teal awning, orange door, red bicycle at left, exactly three terracotta planters at right and black streetlamp. Window/interior frame occupies 15–25% maximum, the observed scene 75–85%, asymmetric candid framing, natural exposure, subtle glass reflection, everyday travel photography without tourism-ad polish. No text, location badge, logos, people added or extra animals. This is a viewpoint adaptation, not literal photo restoration.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "2f846b9ef421dad0cdfb78243d06b8b43b8c3b15f305141ffd9932b220dff334",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one 3:4 travel photograph using attached image as content reference and adapting its viewpoint. View from a moving train window over this lake; dark frame along left and bottom, landscape dominates, slight foreground motion only. Preserve recognizable source details: turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people. Window/interior frame occupies 15–25% maximum, the observed scene 75–85%, asymmetric candid framing, natural exposure, subtle glass reflection, everyday travel photography without tourism-ad polish. No text, location badge, logos, people added or extra animals. This is a viewpoint adaptation, not literal photo restoration.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "31b3e5f6c3f6f61822634b3280744022e4e10f19dd6b8721c5637e9ecdc3d2f2",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one 3:4 travel photograph using attached image as content reference and adapting its viewpoint. View from a parked tram window across an open ground-floor photography studio; these same two people and table visible through its broad open doorway, preserve camera interaction. Preserve recognizable source details: exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction. Window/interior frame occupies 15–25% maximum, the observed scene 75–85%, asymmetric candid framing, natural exposure, subtle glass reflection, everyday travel photography without tourism-ad polish. No text, location badge, logos, people added or extra animals. This is a viewpoint adaptation, not literal photo restoration.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "b0618cc6b992c7202b9470260b6902618ebd14d39ce987a38dc2e55e4598df86",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Create one 3:4 travel photograph using attached image as content reference and adapting its viewpoint. View from parked car side window toward an open patio doorway into this living room; these exact pets play with yarn just inside the open doorway. Preserve recognizable source details: exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action. Window/interior frame occupies 15–25% maximum, the observed scene 75–85%, asymmetric candid framing, natural exposure, subtle glass reflection, everyday travel photography without tourism-ad polish. No text, location badge, logos, people added or extra animals. This is a viewpoint adaptation, not literal photo restoration.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}

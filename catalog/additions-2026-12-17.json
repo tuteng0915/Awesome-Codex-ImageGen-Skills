@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "status": "included; shared-input generations pending",
+  "status": "included; four shared-input samples generated per skill",
   "entries": [
     {
       "slug": "ink-wash-poster",
@@ -24,9 +24,11 @@
       "structure": "SKILL.md; references; examples; multilingual README",
       "license": "AGPL-3.0",
       "note": [
-        "水墨被当作材质而非固定古风滤镜。作者展示了山景照片转译；统一输入实测尚待补充。",
-        "Treats ink as a material rather than a fixed traditional filter. Upstream includes a mountain-photo transformation; shared-input tests are pending."
-      ]
+        "四张统一输入已实测：水墨渗化、纸纹与留白形成统一系列，场景中的主色和关键对象仍可辨认。双人图的持机手势有偏差，不能作为精确动作保真的证明。",
+        "All four shared inputs were tested. Ink blooms, paper texture and negative space form a coherent series with recognizable source colors and objects. The camera-holding gesture drifts in the two-person result; this is not evidence of exact pose fidelity."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     },
     {
       "slug": "fantasy-qiqiguaiguai-skill",
@@ -50,9 +52,11 @@
       "structure": "SKILL.md; agents/openai.yaml; references; examples",
       "license": "MIT",
       "note": [
-        "每轮围绕一个主梗组织素材；需检查小字与幽默是否成立。统一输入实测尚待补充。",
-        "Organizes each result around one core joke; small text and the joke need review. Shared-input tests are pending."
-      ]
+        "四张分别使用咖啡续命、山湖断网、摄影协作和家庭资产争夺的单一主题，主标题可读。全图压字不能保证原图像素不变；猫狗拼贴弱化了狗咬线头的动作，人物持机细节也有变化。",
+        "The four results use one joke each: coffee as life support, disconnecting at the lake, photography expertise and a domestic asset dispute. Main headlines are readable. Image-overlay generation does not guarantee unchanged source pixels; the pet collage weakens the mouth-held yarn action and the camera grip also changes."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     },
     {
       "slug": "fantasy-life-force-portrait-photography",
@@ -76,9 +80,11 @@
       "structure": "SKILL.md; references; assets/atmosphere; assets/showcase",
       "license": "未确认明确许可证 / No explicit license confirmed",
       "note": [
-        "作者有天台、咖啡馆和书店前后对照。参考图片权利需分别确认；统一输入实测尚待补充。",
-        "Upstream has rooftop, cafe and bookstore comparisons. Reference-image rights require separate review; shared-input tests are pending."
-      ]
+        "双人图按身份保留的人像增强处理；其余三张将氛围模式的光线与景深原则改编到建筑、山湖和动物。主对象与事件仍可辨认，但局部纹理、持机手势与光影会变化，不等同于无损修图。",
+        "The two-person input uses identity-preserving portrait enhancement. The other three adapt atmosphere-mode lighting and depth principles to architecture, landscape and animals. Main subjects and events remain recognizable, but local texture, camera grip and lighting change; this is not lossless retouching."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     },
     {
       "slug": "window-scenery-skill",
@@ -102,9 +108,11 @@
       "structure": "SKILL.md; references/style-guide.md; scripts/overlay_badge.py; examples",
       "license": "未确认明确许可证 / No explicit license confirmed",
       "note": [
-        "作者展示六类交通视角。统一输入需改编机位，不能当作忠实照片转绘；实测尚待补充。",
-        "Upstream shows six travel viewpoints. Shared-input use requires viewpoint adaptation, not faithful photo conversion; tests are pending."
-      ]
+        "四张均为视角改编：从交通工具窗内看向咖啡馆、山湖、摄影工作室和开放式客厅，保留窗框与玻璃反射。人物和动物场景经过空间重构，不能当作原场景的忠实记录；未添加虚构地名标。",
+        "All four are viewpoint adaptations: vehicle windows frame the cafe, lake, photography studio and open living room, with visible frames and glass reflections. People and animal scenes are spatially reconstructed rather than faithful records of the original location. No invented location badges were added."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     },
     {
       "slug": "travel-agents",
@@ -128,9 +136,11 @@
       "structure": "travel-agents/SKILL.md; scripts; references; assets/style_samples; style-samples",
       "license": "未确认明确许可证 / No explicit license confirmed",
       "note": [
-        "连续角色与环境主导构图是重点。收录不启动定时任务；统一输入实测尚待补充。",
-        "Focuses on recurring identity and environment-first scenes. Listing it does not start automation; shared-input tests are pending."
-      ]
+        "四张按直接明信片路径生成，以同一小机器人旅行者串联场景，环境占主导。地点标签是合成场景名称，2026.08.21 是示例日期；本轮未验证持久旅行状态、路线规划或定时任务。",
+        "Four direct-path postcards connect the scenes through the same tiny robot traveler and environment-first watercolor composition. Labels name synthetic scenes; 2026.08.21 is an illustrative date. Persistent journey state, routing and scheduled execution were not tested."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     },
     {
       "slug": "photo-to-minimal-form-poster",
@@ -154,9 +164,11 @@
       "structure": "SKILL.md; references; series-lock templates; poster-manifest templates; standalone distribution",
       "license": "MIT",
       "note": [
-        "与 Photo Abstract Editorial 方向相近，区别在严格 50:50、轮廓抽象与可传递系列状态。统一输入实测尚待补充。",
-        "Related to Photo Abstract Editorial, with strict 50:50 layout, contour abstraction and portable series state. Shared-input tests are pending."
-      ]
+        "四张均测试上半摄影、下半轮廓抽象的双联结构，并记录系列锁与逐图 manifest。严格 50:50、3:4 和上半只裁剪是作者规范，生成结果仍需逐项检查；内置模型可能重绘照片，不能宣称像素级原图保真。",
+        "All four test photography-above / contour-abstraction-below layouts, with a series lock and per-source manifests. Exact 50:50, 3:4 and crop-only photography are upstream requirements that still need individual checks. Native generation can redraw the photo, so pixel-level source fidelity is not claimed."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     },
     {
       "slug": "codex-ppt-skill",
@@ -180,9 +192,11 @@
       "structure": "skills/codex-ppt/SKILL.md; docs; prompts; references; scripts/assemble_ppt.py",
       "license": "MIT",
       "note": [
-        "先确认大纲与样张，再批量制作。作者有案例展示；单页改编不能代表完整 deck 流程，统一输入实测尚待补充。",
-        "Approves outline and sample before batch production. Upstream publishes examples; a single adapted slide does not validate the full deck workflow. Shared-input tests are pending."
-      ]
+        "四张为基于统一输入改编的独立单页视觉说明，使用源图与三个短标签讲解画面元素。仅测试整页图片的视觉终点；没有执行完整大纲审批、跨页叙事或 PPTX 组装流程，页面元素也不是独立可编辑对象。",
+        "These are four independent single-slide visual explanations adapted from the shared inputs, pairing the source scene with three short callouts. They test the full-slide image endpoint only, not outline approvals, cross-slide narrative or PPTX assembly; slide elements are not separately editable objects."
+      ],
+      "sample_status": "generated",
+      "sample_count": 4
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill",
+  "upstream_commit": "bff3ebd5355223bc08d2315d84480cee48de7fe2",
+  "scope_and_limitations": {
+    "zh": "四张分别使用咖啡续命、山湖断网、摄影协作和家庭资产争夺的单一主题，主标题可读。全图压字不能保证原图像素不变；猫狗拼贴弱化了狗咬线头的动作，人物持机细节也有变化。",
+    "en": "The four results use one joke each: coffee as life support, disconnecting at the lake, photography expertise and a domestic asset dispute. Main headlines are readable. Image-overlay generation does not guarantee unchanged source pixels; the pet collage weakens the mouth-held yarn action and the camera grip also changes."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "9a2773f22952925e3e1471e40b473aedc36513a024e78a9523c38e1154e90bf6",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Input image is the unique edit target. Create one 3:4 witty contemporary editorial social poster, clear bold oversized headline exactly “成年人合法续命装置”. T3 full-photo overlay: retain the actual source photo and its scene as underlying image, do not replace with a similar photo, bold cream or black type directly across quiet areas without hiding defining objects. Only small secondary line “日常观察”.  Preserve white corner cafe with teal awning, orange door, red bicycle at left, exactly three terracotta planters at right and black streetlamp. One joke only; no logos, invented extra objects or dense small text.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "937d94bc5dea104b5014cd4794ac9d9d3659617e4069f0520cdd3d74f91ab6e2",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Input image is the unique edit target. Create one 3:4 witty contemporary editorial social poster, clear bold oversized headline exactly “信号没有，精神满格”. T3 full-photo overlay: retain the actual source photo and its scene as underlying image, do not replace with a similar photo, bold cream or black type directly across quiet areas without hiding defining objects. Only small secondary line “日常观察”.  Preserve turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people. One joke only; no logos, invented extra objects or dense small text.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "1ab0a7025143e89f47ad4b035c253cfcdce7bebb3dcea3cb6799cdefae7b9d5e",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Input image is the unique edit target. Create one 3:4 witty contemporary editorial social poster, clear bold oversized headline exactly “EXPERT MODE”. T1 portrait editorial: preserve both faces, expressions, clothing, age and pose. Cream navy mustard palette, headline behind heads, only small subtitle “老师已到位”. Preserve exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction. One joke only; no logos, invented extra objects or dense small text.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "c7831d8c23762bfca6479d3aee375dc773640a8f1b6eea71f2654d3e238512d5",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Input image is the unique edit target. Create one 3:4 witty contemporary editorial social poster, clear bold oversized headline exactly “家庭资产争夺战”. T2 object collage: cut out these exact pets and their red ball; a single domestic asset-dispute metaphor, cream red black palette, torn-paper texture, arrows linking ball to each animal, only small labels “甲方” and “乙方”. Preserve exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action. One joke only; no logos, invented extra objects or dense small text.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}

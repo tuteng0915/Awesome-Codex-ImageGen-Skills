@@ -7,7 +7,7 @@
     <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/Codex-ImageGen-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex ImageGen">
     <img src="https://img.shields.io/badge/skills-75-ec4899?style=flat-square" alt="75 curated skill entries">
-    <img src="https://img.shields.io/badge/generated_samples-296-7c3aed?style=flat-square" alt="296 generated samples">
+    <img src="https://img.shields.io/badge/generated_samples-324-7c3aed?style=flat-square" alt="324 generated samples">
     <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square" alt="PRs welcome"></a>
   </p>
   <p>
@@ -57,9 +57,13 @@
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-作者有天台、咖啡馆和书店前后对照。参考图片权利需分别确认；统一输入实测尚待补充。
+双人图按身份保留的人像增强处理；其余三张将氛围模式的光线与景深原则改编到建筑、山湖和动物。主对象与事件仍可辨认，但局部纹理、持机手势与光影会变化，不等同于无损修图。
 
 </details>
+
+<p align="center">
+  <a href="examples/fantasy-life-force-portrait-photography/README.md"><img src="assets/showcase-previews/fantasy-life-force-portrait-photography.webp" alt="Fantasy 生命感人像摄影 — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography#readme)
 
@@ -77,9 +81,13 @@
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-作者展示六类交通视角。统一输入需改编机位，不能当作忠实照片转绘；实测尚待补充。
+四张均为视角改编：从交通工具窗内看向咖啡馆、山湖、摄影工作室和开放式客厅，保留窗框与玻璃反射。人物和动物场景经过空间重构，不能当作原场景的忠实记录；未添加虚构地名标。
 
 </details>
+
+<p align="center">
+  <a href="examples/window-scenery-skill/README.md"><img src="assets/showcase-previews/window-scenery-skill.webp" alt="Window Scenery / 车窗里的风景 — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/dacnay816y62-hub/window-scenery-skill#readme)
 
@@ -97,9 +105,13 @@
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-连续角色与环境主导构图是重点。收录不启动定时任务；统一输入实测尚待补充。
+四张按直接明信片路径生成，以同一小机器人旅行者串联场景，环境占主导。地点标签是合成场景名称，2026.08.21 是示例日期；本轮未验证持久旅行状态、路线规划或定时任务。
 
 </details>
+
+<p align="center">
+  <a href="examples/travel-agents/README.md"><img src="assets/showcase-previews/travel-agents.webp" alt="Travel Agents — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/wallyz-ai/travel-agents#readme)
 
@@ -117,9 +129,13 @@
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-与 Photo Abstract Editorial 方向相近，区别在严格 50:50、轮廓抽象与可传递系列状态。统一输入实测尚待补充。
+四张均测试上半摄影、下半轮廓抽象的双联结构，并记录系列锁与逐图 manifest。严格 50:50、3:4 和上半只裁剪是作者规范，生成结果仍需逐项检查；内置模型可能重绘照片，不能宣称像素级原图保真。
 
 </details>
+
+<p align="center">
+  <a href="examples/photo-to-minimal-form-poster/README.md"><img src="assets/showcase-previews/photo-to-minimal-form-poster.webp" alt="Photo to Minimal Form Poster — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/SARSfang/photo-to-minimal-form-poster#readme)
 
@@ -1103,9 +1119,13 @@ showcase 中的动物、幽灵、机器人和物件整体具有清楚的圆形�
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-水墨被当作材质而非固定古风滤镜。作者展示了山景照片转译；统一输入实测尚待补充。
+四张统一输入已实测：水墨渗化、纸纹与留白形成统一系列，场景中的主色和关键对象仍可辨认。双人图的持机手势有偏差，不能作为精确动作保真的证明。
 
 </details>
+
+<p align="center">
+  <a href="examples/ink-wash-poster/README.md"><img src="assets/showcase-previews/ink-wash-poster.webp" alt="Ink Wash Poster — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/TwentyfiveBTea/ink-wash-poster#readme)
 
@@ -1123,9 +1143,13 @@ showcase 中的动物、幽灵、机器人和物件整体具有清楚的圆形�
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-每轮围绕一个主梗组织素材；需检查小字与幽默是否成立。统一输入实测尚待补充。
+四张分别使用咖啡续命、山湖断网、摄影协作和家庭资产争夺的单一主题，主标题可读。全图压字不能保证原图像素不变；猫狗拼贴弱化了狗咬线头的动作，人物持机细节也有变化。
 
 </details>
+
+<p align="center">
+  <a href="examples/fantasy-qiqiguaiguai-skill/README.md"><img src="assets/showcase-previews/fantasy-qiqiguaiguai-skill.webp" alt="FANTASY 奇奇怪怪 — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill#readme)
 
@@ -1483,9 +1507,13 @@ showcase 中的动物、幽灵、机器人和物件整体具有清楚的圆形�
 <details>
 <summary><strong>✨ 特色与备注</strong></summary>
 
-先确认大纲与样张，再批量制作。作者有案例展示；单页改编不能代表完整 deck 流程，统一输入实测尚待补充。
+四张为基于统一输入改编的独立单页视觉说明，使用源图与三个短标签讲解画面元素。仅测试整页图片的视觉终点；没有执行完整大纲审批、跨页叙事或 PPTX 组装流程，页面元素也不是独立可编辑对象。
 
 </details>
+
+<p align="center">
+  <a href="examples/codex-ppt-skill/README.md"><img src="assets/showcase-previews/codex-ppt-skill.webp" alt="Codex PPT Skill — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [作者示例与使用说明 ↗](https://github.com/ningzimu/codex-ppt-skill#readme)
 

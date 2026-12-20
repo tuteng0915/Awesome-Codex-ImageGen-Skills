@@ -6,12 +6,27 @@
     {
       "id": "fantasy-life-force-portrait-photography",
       "source": "https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/fantasy-life-force-portrait-photography.webp",
+      "examples": "examples/fantasy-life-force-portrait-photography/README.md",
+      "images": [
+        "examples/fantasy-life-force-portrait-photography/01-architecture-cafe.png",
+        "examples/fantasy-life-force-portrait-photography/02-mountain-lake.png",
+        "examples/fantasy-life-force-portrait-photography/03-portrait-camera-duo.png",
+        "examples/fantasy-life-force-portrait-photography/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/fantasy-life-force-portrait-photography/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/fantasy-life-force-portrait-photography/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/fantasy-life-force-portrait-photography/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/fantasy-life-force-portrait-photography/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "fantasy-life-force-portrait-photography",
+          "preview": "assets/showcase-previews/fantasy-life-force-portrait-photography.webp"
+        }
+      ],
       "zh": {
         "name": "Fantasy 生命感人像摄影",
         "description": "在保留生活照人物与事件的前提下，重新组织光线、景深、色温和前景，也支持原创电影化人像。",
@@ -42,12 +57,27 @@
     {
       "id": "window-scenery-skill",
       "source": "https://github.com/dacnay816y62-hub/window-scenery-skill",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/window-scenery-skill.webp",
+      "examples": "examples/window-scenery-skill/README.md",
+      "images": [
+        "examples/window-scenery-skill/01-architecture-cafe.png",
+        "examples/window-scenery-skill/02-mountain-lake.png",
+        "examples/window-scenery-skill/03-portrait-camera-duo.png",
+        "examples/window-scenery-skill/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/window-scenery-skill/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/window-scenery-skill/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/window-scenery-skill/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/window-scenery-skill/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "window-scenery-skill",
+          "preview": "assets/showcase-previews/window-scenery-skill.webp"
+        }
+      ],
       "zh": {
         "name": "Window Scenery / 车窗里的风景",
         "description": "以车窗、火车窗、船舱或机窗为前景，将真实地点重构成旅途中向外观看的摄影画面。",
@@ -78,12 +108,27 @@
     {
       "id": "travel-agents",
       "source": "https://github.com/wallyz-ai/travel-agents",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/travel-agents.webp",
+      "examples": "examples/travel-agents/README.md",
+      "images": [
+        "examples/travel-agents/01-architecture-cafe.png",
+        "examples/travel-agents/02-mountain-lake.png",
+        "examples/travel-agents/03-portrait-camera-duo.png",
+        "examples/travel-agents/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/travel-agents/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/travel-agents/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/travel-agents/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/travel-agents/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "travel-agents",
+          "preview": "assets/showcase-previews/travel-agents.webp"
+        }
+      ],
       "zh": {
         "name": "Travel Agents",
         "description": "让固定的小旅行者沿路线出发，以水彩明信片记录目的地、日期与当地活动，支持连续旅行状态。",
@@ -114,12 +159,27 @@
     {
       "id": "photo-to-minimal-form-poster",
       "source": "https://github.com/SARSfang/photo-to-minimal-form-poster",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/photo-to-minimal-form-poster.webp",
+      "examples": "examples/photo-to-minimal-form-poster/README.md",
+      "images": [
+        "examples/photo-to-minimal-form-poster/01-architecture-cafe.png",
+        "examples/photo-to-minimal-form-poster/02-mountain-lake.png",
+        "examples/photo-to-minimal-form-poster/03-portrait-camera-duo.png",
+        "examples/photo-to-minimal-form-poster/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/photo-to-minimal-form-poster/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/photo-to-minimal-form-poster/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/photo-to-minimal-form-poster/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/photo-to-minimal-form-poster/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "photo-to-minimal-form-poster",
+          "preview": "assets/showcase-previews/photo-to-minimal-form-poster.webp"
+        }
+      ],
       "zh": {
         "name": "Photo to Minimal Form Poster",
         "description": "将照片制作成上半摄影、下半简化抽象的 3:4 双联海报，通过系列锁与逐图 manifest 维持一致性。",
@@ -1731,12 +1791,27 @@
     {
       "id": "ink-wash-poster",
       "source": "https://github.com/TwentyfiveBTea/ink-wash-poster",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/ink-wash-poster.webp",
+      "examples": "examples/ink-wash-poster/README.md",
+      "images": [
+        "examples/ink-wash-poster/01-architecture-cafe.png",
+        "examples/ink-wash-poster/02-mountain-lake.png",
+        "examples/ink-wash-poster/03-portrait-camera-duo.png",
+        "examples/ink-wash-poster/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/ink-wash-poster/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/ink-wash-poster/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/ink-wash-poster/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/ink-wash-poster/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "ink-wash-poster",
+          "preview": "assets/showcase-previews/ink-wash-poster.webp"
+        }
+      ],
       "zh": {
         "name": "Ink Wash Poster",
         "description": "将照片或文字主题转译为现代水墨编辑海报，用纸张、墨色渗化、克制排印与留白组织画面。",
@@ -1767,12 +1842,27 @@
     {
       "id": "fantasy-qiqiguaiguai-skill",
       "source": "https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/fantasy-qiqiguaiguai-skill.webp",
+      "examples": "examples/fantasy-qiqiguaiguai-skill/README.md",
+      "images": [
+        "examples/fantasy-qiqiguaiguai-skill/01-architecture-cafe.png",
+        "examples/fantasy-qiqiguaiguai-skill/02-mountain-lake.png",
+        "examples/fantasy-qiqiguaiguai-skill/03-portrait-camera-duo.png",
+        "examples/fantasy-qiqiguaiguai-skill/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/fantasy-qiqiguaiguai-skill/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/fantasy-qiqiguaiguai-skill/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/fantasy-qiqiguaiguai-skill/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/fantasy-qiqiguaiguai-skill/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "fantasy-qiqiguaiguai-skill",
+          "preview": "assets/showcase-previews/fantasy-qiqiguaiguai-skill.webp"
+        }
+      ],
       "zh": {
         "name": "FANTASY 奇奇怪怪",
         "description": "从照片、宠物、票据和生活碎片中提炼幽默角度，选择人像、杂物拼贴或全图压字方案，生成社交海报。",
@@ -2364,12 +2454,27 @@
     {
       "id": "codex-ppt-skill",
       "source": "https://github.com/ningzimu/codex-ppt-skill",
-      "preview": "placeholder.svg",
-      "examples": "README.md",
-      "images": [],
-      "thumbnails": [],
-      "sample_status": "upstream-only",
-      "variants": [],
+      "preview": "assets/showcase-previews/codex-ppt-skill.webp",
+      "examples": "examples/codex-ppt-skill/README.md",
+      "images": [
+        "examples/codex-ppt-skill/01-architecture-cafe.png",
+        "examples/codex-ppt-skill/02-mountain-lake.png",
+        "examples/codex-ppt-skill/03-portrait-camera-duo.png",
+        "examples/codex-ppt-skill/04-animal-cat-dog.png"
+      ],
+      "thumbnails": [
+        "assets/gallery-thumbnails/codex-ppt-skill/01-architecture-cafe.webp",
+        "assets/gallery-thumbnails/codex-ppt-skill/02-mountain-lake.webp",
+        "assets/gallery-thumbnails/codex-ppt-skill/03-portrait-camera-duo.webp",
+        "assets/gallery-thumbnails/codex-ppt-skill/04-animal-cat-dog.webp"
+      ],
+      "sample_status": "generated",
+      "variants": [
+        {
+          "id": "codex-ppt-skill",
+          "preview": "assets/showcase-previews/codex-ppt-skill.webp"
+        }
+      ],
       "zh": {
         "name": "Codex PPT Skill",
         "description": "从文章、报告、论文或课程内容规划大纲与视觉方向，逐页生成整幅幻灯片图片，再组装为 PPTX。",

@@ -7,7 +7,7 @@
     <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
     <img src="https://img.shields.io/badge/Codex-ImageGen-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex ImageGen">
     <img src="https://img.shields.io/badge/skills-75-ec4899?style=flat-square" alt="75 curated skill entries">
-    <img src="https://img.shields.io/badge/generated_samples-296-7c3aed?style=flat-square" alt="296 generated samples">
+    <img src="https://img.shields.io/badge/generated_samples-324-7c3aed?style=flat-square" alt="324 generated samples">
     <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=flat-square" alt="PRs welcome"></a>
   </p>
   <p>
@@ -56,9 +56,13 @@ Reworks light, depth, color temperature and foreground while retaining a snapsho
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Upstream has rooftop, cafe and bookstore comparisons. Reference-image rights require separate review; shared-input tests are pending.
+The two-person input uses identity-preserving portrait enhancement. The other three adapt atmosphere-mode lighting and depth principles to architecture, landscape and animals. Main subjects and events remain recognizable, but local texture, camera grip and lighting change; this is not lossless retouching.
 
 </details>
+
+<p align="center">
+  <a href="examples/fantasy-life-force-portrait-photography/README.md"><img src="assets/showcase-previews/fantasy-life-force-portrait-photography.webp" alt="Fantasy 生命感人像摄影 — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography#readme)
 
@@ -76,9 +80,13 @@ Frames real destinations through car, train, boat or aircraft windows to create 
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Upstream shows six travel viewpoints. Shared-input use requires viewpoint adaptation, not faithful photo conversion; tests are pending.
+All four are viewpoint adaptations: vehicle windows frame the cafe, lake, photography studio and open living room, with visible frames and glass reflections. People and animal scenes are spatially reconstructed rather than faithful records of the original location. No invented location badges were added.
 
 </details>
+
+<p align="center">
+  <a href="examples/window-scenery-skill/README.md"><img src="assets/showcase-previews/window-scenery-skill.webp" alt="Window Scenery / 车窗里的风景 — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/dacnay816y62-hub/window-scenery-skill#readme)
 
@@ -96,9 +104,13 @@ Sends a recurring tiny traveler along a route, recording destinations, dates and
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Focuses on recurring identity and environment-first scenes. Listing it does not start automation; shared-input tests are pending.
+Four direct-path postcards connect the scenes through the same tiny robot traveler and environment-first watercolor composition. Labels name synthetic scenes; 2026.08.21 is an illustrative date. Persistent journey state, routing and scheduled execution were not tested.
 
 </details>
+
+<p align="center">
+  <a href="examples/travel-agents/README.md"><img src="assets/showcase-previews/travel-agents.webp" alt="Travel Agents — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/wallyz-ai/travel-agents#readme)
 
@@ -116,9 +128,13 @@ Creates 3:4 posters with photography above simplified abstraction, using series 
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Related to Photo Abstract Editorial, with strict 50:50 layout, contour abstraction and portable series state. Shared-input tests are pending.
+All four test photography-above / contour-abstraction-below layouts, with a series lock and per-source manifests. Exact 50:50, 3:4 and crop-only photography are upstream requirements that still need individual checks. Native generation can redraw the photo, so pixel-level source fidelity is not claimed.
 
 </details>
+
+<p align="center">
+  <a href="examples/photo-to-minimal-form-poster/README.md"><img src="assets/showcase-previews/photo-to-minimal-form-poster.webp" alt="Photo to Minimal Form Poster — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/SARSfang/photo-to-minimal-form-poster#readme)
 
@@ -1102,9 +1118,13 @@ Turns photos or text themes into contemporary ink-wash editorial posters through
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Treats ink as a material rather than a fixed traditional filter. Upstream includes a mountain-photo transformation; shared-input tests are pending.
+All four shared inputs were tested. Ink blooms, paper texture and negative space form a coherent series with recognizable source colors and objects. The camera-holding gesture drifts in the two-person result; this is not evidence of exact pose fidelity.
 
 </details>
+
+<p align="center">
+  <a href="examples/ink-wash-poster/README.md"><img src="assets/showcase-previews/ink-wash-poster.webp" alt="Ink Wash Poster — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/TwentyfiveBTea/ink-wash-poster#readme)
 
@@ -1122,9 +1142,13 @@ Finds a humorous angle in photos, pets, receipts and everyday fragments, then cr
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Organizes each result around one core joke; small text and the joke need review. Shared-input tests are pending.
+The four results use one joke each: coffee as life support, disconnecting at the lake, photography expertise and a domestic asset dispute. Main headlines are readable. Image-overlay generation does not guarantee unchanged source pixels; the pet collage weakens the mouth-held yarn action and the camera grip also changes.
 
 </details>
+
+<p align="center">
+  <a href="examples/fantasy-qiqiguaiguai-skill/README.md"><img src="assets/showcase-previews/fantasy-qiqiguaiguai-skill.webp" alt="FANTASY 奇奇怪怪 — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill#readme)
 
@@ -1482,9 +1506,13 @@ Plans an outline and visual direction from articles, reports, papers or lessons,
 <details>
 <summary><strong>✨ Features & notes</strong></summary>
 
-Approves outline and sample before batch production. Upstream publishes examples; a single adapted slide does not validate the full deck workflow. Shared-input tests are pending.
+These are four independent single-slide visual explanations adapted from the shared inputs, pairing the source scene with three short callouts. They test the full-slide image endpoint only, not outline approvals, cross-slide narrative or PPTX assembly; slide elements are not separately editable objects.
 
 </details>
+
+<p align="center">
+  <a href="examples/codex-ppt-skill/README.md"><img src="assets/showcase-previews/codex-ppt-skill.webp" alt="Codex PPT Skill — four standardized samples" width="100%" loading="lazy"></a>
+</p>
 
 [Author examples & documentation ↗](https://github.com/ningzimu/codex-ppt-skill#readme)
 

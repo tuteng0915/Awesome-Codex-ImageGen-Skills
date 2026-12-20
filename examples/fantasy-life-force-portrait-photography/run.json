@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography",
+  "upstream_commit": "6b68ff1c1bdf5de054b5991d4ec4a03459e9542e",
+  "scope_and_limitations": {
+    "zh": "双人图按身份保留的人像增强处理；其余三张将氛围模式的光线与景深原则改编到建筑、山湖和动物。主对象与事件仍可辨认，但局部纹理、持机手势与光影会变化，不等同于无损修图。",
+    "en": "The two-person input uses identity-preserving portrait enhancement. The other three adapt atmosphere-mode lighting and depth principles to architecture, landscape and animals. Main subjects and events remain recognizable, but local texture, camera grip and lighting change; this is not lossless retouching."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "3b233f6b2bd635fcc62ee9ff91bc2b4def642baa6839dadf93638887d68303b0",
+      "width": 1536,
+      "height": 1024,
+      "prompt": "Edit the attached source photo into a vivid lifelike cinematic photograph using Fantasy life-force photography MODE C atmosphere principles adapted to this nonportrait scene. Preserve exactly the same scene, subjects, event, object counts, shapes and relationships: white corner cafe with teal awning, orange door, red bicycle at left, exactly three terracotta planters at right and black streetlamp. Change only lighting, optical depth, color temperature and restrained foreground softness. Warm slanted afternoon hard sunlight through foliage, cool teal shade, luminous orange highlights. Real optical texture, restrained bloom only on bright edges, avoid beauty smoothing, extra people or animals, text, artificial plastic rendering. Single complete photographic image, original aspect ratio.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "96a23ac89a6119c93a55283c40f577592c9212b06c59d36200f363bf0cb461c9",
+      "width": 1536,
+      "height": 1024,
+      "prompt": "Edit the attached source photo into a vivid lifelike cinematic photograph using Fantasy life-force photography MODE C atmosphere principles adapted to this nonportrait scene. Preserve exactly the same scene, subjects, event, object counts, shapes and relationships: turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people. Change only lighting, optical depth, color temperature and restrained foreground softness. Cool mountain mist and a narrow golden shaft across water, real luminous depth without oversaturation. Real optical texture, restrained bloom only on bright edges, avoid beauty smoothing, extra people or animals, text, artificial plastic rendering. Single complete photographic image, original aspect ratio.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "a7bec2949dc63545b67176208f1c62ecbb43d21b1b0bbb3ebcf01499704d2383",
+      "width": 1024,
+      "height": 1536,
+      "prompt": "Edit the attached source photo into a vivid lifelike cinematic photograph using Fantasy life-force photography MODE A identity-preserving portrait enhancement. Preserve exactly the same scene, subjects, event, object counts, shapes and relationships: exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction. Change only lighting, optical depth, color temperature and restrained foreground softness. Window hard light across table and cheeks, naturally imperfect skin, individual hair strands, navy/ochre complementary color, shallow but readable depth. Real optical texture, restrained bloom only on bright edges, avoid beauty smoothing, extra people or animals, text, artificial plastic rendering. Single complete photographic image, original aspect ratio.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "92ff32dd94223782a9a75ee0f6e5e6f57600705a792575f23bec35cfa6d5aa29",
+      "width": 1536,
+      "height": 1024,
+      "prompt": "Edit the attached source photo into a vivid lifelike cinematic photograph using Fantasy life-force photography MODE C atmosphere principles adapted to this nonportrait scene. Preserve exactly the same scene, subjects, event, object counts, shapes and relationships: exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action. Change only lighting, optical depth, color temperature and restrained foreground softness. Low warm afternoon sunlight through room window, bright fur rimlight, natural mid-action candid energy. Real optical texture, restrained bloom only on bright edges, avoid beauty smoothing, extra people or animals, text, artificial plastic rendering. Single complete photographic image, original aspect ratio.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}

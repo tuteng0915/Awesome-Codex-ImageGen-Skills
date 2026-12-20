@@ -1,0 +1,100 @@
+{
+  "document_type": "poster-manifest",
+  "schema_version": 3,
+  "source": {
+    "label": "04-animal-cat-dog",
+    "orientation": "landscape"
+  },
+  "series": {
+    "preset_id": "ivory-editorial-v1",
+    "lock_schema_version": 3
+  },
+  "crop": {
+    "target_ratio": "3:2",
+    "description": "Subject-focused source crop requested in upper half; generated image fidelity not guaranteed.",
+    "protected_content": [
+      "Orange cat contour",
+      "Black-white dog contour",
+      "Green couch block",
+      "Mustard cushion",
+      "Red yarn circle and line"
+    ],
+    "discarded_secondary_content": [
+      "Peripheral background reduced"
+    ]
+  },
+  "resolved_palette": {
+    "restraint_note": "Approximate source-derived color roles, not measured sampled pixels",
+    "colors": [
+      {
+        "role": "subject",
+        "value": "#CB8B36",
+        "is_mandatory": true
+      },
+      {
+        "role": "dark-anchor",
+        "value": "#242720",
+        "is_mandatory": true
+      },
+      {
+        "role": "accent",
+        "value": "#C83535",
+        "is_mandatory": true
+      }
+    ]
+  },
+  "resolved_elements": {
+    "count": 5,
+    "elements": [
+      {
+        "role": "primary-form",
+        "description": "Orange cat contour",
+        "photo_origin": "04-animal-cat-dog",
+        "is_mandatory": true
+      },
+      {
+        "role": "secondary-structure",
+        "description": "Black-white dog contour",
+        "photo_origin": "04-animal-cat-dog",
+        "is_mandatory": true
+      },
+      {
+        "role": "spatial-anchor",
+        "description": "Green couch block",
+        "photo_origin": "04-animal-cat-dog",
+        "is_mandatory": true
+      },
+      {
+        "role": "detail-mark",
+        "description": "Mustard cushion",
+        "photo_origin": "04-animal-cat-dog",
+        "is_mandatory": false
+      },
+      {
+        "role": "organic-accent",
+        "description": "Red yarn circle and line",
+        "photo_origin": "04-animal-cat-dog",
+        "is_mandatory": false
+      }
+    ]
+  },
+  "generation": {
+    "status": "generated",
+    "retry_count": 0,
+    "retry_defect": null
+  },
+  "quality_checks": {
+    "canvas_3_4": true,
+    "one_source": true,
+    "split_exactly_50_50": null,
+    "photo_fills_top_edge_to_edge": true,
+    "no_divider_no_gap": true,
+    "photo_strictly_faithful": null,
+    "element_count_in_range": true,
+    "no_added_text": true,
+    "instantly_recognizable": true
+  },
+  "notes": [
+    "Visual review only; exact split and pixel-level photographic fidelity were not verified. See run.json for actual prompt, dimensions, hashes and upstream revision."
+  ]
+}

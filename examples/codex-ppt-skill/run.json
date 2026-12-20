@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-20",
+  "backend": "built-in image_gen",
+  "model": "not disclosed by tool",
+  "upstream": "https://github.com/ningzimu/codex-ppt-skill",
+  "upstream_commit": "781c3cc1a29fe91bda3392b684d104a13342dace",
+  "scope_and_limitations": {
+    "zh": "四张为基于统一输入改编的独立单页视觉说明，使用源图与三个短标签讲解画面元素。仅测试整页图片的视觉终点；没有执行完整大纲审批、跨页叙事或 PPTX 组装流程，页面元素也不是独立可编辑对象。",
+    "en": "These are four independent single-slide visual explanations adapted from the shared inputs, pairing the source scene with three short callouts. They test the full-slide image endpoint only, not outline approvals, cross-slide narrative or PPTX assembly; slide elements are not separately editable objects."
+  },
+  "samples": [
+    {
+      "input": "../../fixtures/01-architecture-cafe.png",
+      "input_sha256": "b3ce3bcc134ac6603caeaf32276642c27aac5258ad01d377d4986342f0af9b87",
+      "output": "01-architecture-cafe.png",
+      "output_sha256": "29fa4aafd2517ffbe2e480d4bb19cccbee2ab37f81f6aaa6c76e8032d8cab4a7",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Codex PPT single-slide visual sample, not a complete deck. Create a polished 16:9 explanatory slide as a single raster image. Attached fixture is required source visual, clearly show it large on left 62%, preserve its content white corner cafe with teal awning, orange door, red bicycle at left, exactly three terracotta planters at right and black streetlamp. Right 32% has three spacious vertically arranged numbered visual callouts with tiny source-derived detail crops or simple arrows, labels exactly “色彩”, “动线”, “识别”. Title at top exactly “街角咖啡馆”. Warm offwhite background, charcoal type, restrained teal and vermilion accents derived from source, bold readable Chinese typography, subtle pencil annotations and editorial alignment, excellent visual hierarchy. Explain composition and visual storytelling without invented statistics, charts or factual claims. No footer, slide number, branding, extra text or full deck mockup.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/02-mountain-lake.png",
+      "input_sha256": "ae5d234888910a036b9d03059084d50f9f8c3a1b3263d480be22f3ee806c9796",
+      "output": "02-mountain-lake.png",
+      "output_sha256": "d9887a2c5a19753fdfc9568abc32c9181697b6190cba433c9efbc2f9792c310a",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Codex PPT single-slide visual sample, not a complete deck. Create a polished 16:9 explanatory slide as a single raster image. Attached fixture is required source visual, clearly show it large on left 62%, preserve its content turquoise mountain lake, forest, two misty mountain peaks, foreground wooden bridge and a red umbrella at its right end; no people. Right 32% has three spacious vertically arranged numbered visual callouts with tiny source-derived detail crops or simple arrows, labels exactly “前景”, “水体”, “山势”. Title at top exactly “山湖景观”. Warm offwhite background, charcoal type, restrained teal and vermilion accents derived from source, bold readable Chinese typography, subtle pencil annotations and editorial alignment, excellent visual hierarchy. Explain composition and visual storytelling without invented statistics, charts or factual claims. No footer, slide number, branding, extra text or full deck mockup.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/03-portrait-camera-duo.png",
+      "input_sha256": "8eaf65db45b9dfd3aec05c126644181daf6ba9f4fe5c2026489af243de175aa0",
+      "output": "03-portrait-camera-duo.png",
+      "output_sha256": "e6a4af90ec1c0d1207964ca1ec88f79452a3392c63bbaa09f2b1484ab5d8d655",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Codex PPT single-slide visual sample, not a complete deck. Create a polished 16:9 explanatory slide as a single raster image. Attached fixture is required source visual, clearly show it large on left 62%, preserve its content exactly two people: middle-aged Chinese professional woman in navy blazer and cream blouse at left pointing to a contact sheet, young white curly-haired man in mustard jacket and striped shirt at right holding teal camera with both hands, wooden studio table, blue mug; preserve both faces, ages, ethnicity, clothes, hands and interaction. Right 32% has three spacious vertically arranged numbered visual callouts with tiny source-derived detail crops or simple arrows, labels exactly “观察”, “讨论”, “记录”. Title at top exactly “协作摄影”. Warm offwhite background, charcoal type, restrained teal and vermilion accents derived from source, bold readable Chinese typography, subtle pencil annotations and editorial alignment, excellent visual hierarchy. Explain composition and visual storytelling without invented statistics, charts or factual claims. No footer, slide number, branding, extra text or full deck mockup.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    },
+    {
+      "input": "../../fixtures/04-animal-cat-dog.png",
+      "input_sha256": "675252346b3ce003cfa13de42727aada907935b7930a0300e0e3f353f8d73111",
+      "output": "04-animal-cat-dog.png",
+      "output_sha256": "5542c4b99a23b3c9bccbf5c919e487ca76e87ca63900b0c8112b8938809c4409",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Codex PPT single-slide visual sample, not a complete deck. Create a polished 16:9 explanatory slide as a single raster image. Attached fixture is required source visual, clearly show it large on left 62%, preserve its content exactly one orange tabby cat at left reaching its right paw toward a red yarn ball and one black-white border collie at right pulling its yarn strand, cream rug, green couch, mustard pillow; preserve markings, anatomy and playful action. Right 32% has three spacious vertically arranged numbered visual callouts with tiny source-derived detail crops or simple arrows, labels exactly “目标”, “张力”, “反馈”. Title at top exactly “互动的瞬间”. Warm offwhite background, charcoal type, restrained teal and vermilion accents derived from source, bold readable Chinese typography, subtle pencil annotations and editorial alignment, excellent visual hierarchy. Explain composition and visual storytelling without invented statistics, charts or factual claims. No footer, slide number, branding, extra text or full deck mockup.",
+      "review": "See bilingual scope and limitations below; no numerical score assigned."
+    }
+  ]
+}
